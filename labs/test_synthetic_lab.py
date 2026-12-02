@@ -1,6 +1,7 @@
 """New AI-assisted offline synthetic regression example; not recovered research evidence."""
 import unittest
 
+
 def private_file_mode(mode):
     # Review supplied permission bits; no host changes.
     return isinstance(mode,int) and not isinstance(mode,bool) and 0 <= mode <= 0o777 and (mode & 0o077) == 0 and (mode & 0o100) == 0
